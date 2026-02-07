@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f3ff;
+}
+
+.main-container {
+    display: flex;
+    background-color: white;
+    border-radius: 30px;
+    box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.05);
+    max-width: 600px;
+    overflow: hidden;
+}
+
+/* --- Lado Izquierdo --- */
+.result-card {
+    background: linear-gradient(to bottom, #775ffb, #302ee8);
+    color: white;
+    padding: 40px;
+    text-align: center;
+    flex: 1;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.result-card h3 { opacity: 0.8; font-weight: 500; }
+
+.score-circle {
+    background: linear-gradient(to bottom, #4d33fa, rgba(255, 255, 255, 0));
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.score-circle h1 { font-size: 50px; }
+.score-circle span { opacity: 0.5; font-size: 14px; }
+
+.result-card h2 { margin-bottom: 10px; }
+.result-card p { font-size: 14px; opacity: 0.7; line-height: 1.4; }
+
+/* --- Lado Derecho --- */
+.summary-card {
+    padding: 40px;
+    flex: 1;
+}
+
+.summary-card h3 { margin-bottom: 20px; color: #303b5a; }
+
+.stats-list { margin-bottom: 30px; }
+
+.stat-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+/* Colores de las categorías */
+.reaction { background-color: #fff6f5; color: #ff5b5b; }
+.memory   { background-color: #fffbf2; color: #ffb11e; }
+.verbal   { background-color: #f2fbfa; color: #00bc8c; }
+.visual   { background-color: #f3f3ff; color: #1125d4; }
+
+.score { color: #303b5a; }
+.score strong { color: black; }
+
+.continue-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    background-color: #303b5a;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.continue-btn:hover { background-color: #1125d4; }
+
+/* Responsive para celulares */
+@media (max-width: 500px) {
+    .main-container { flex-direction: column; border-radius: 0; }
+    .result-card { border-radius: 0 0 30px 30px; }
+}
